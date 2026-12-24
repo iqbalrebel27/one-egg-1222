@@ -2,8 +2,8 @@
 """Entry for the make.fun bounty: One Egg, One Seriously Upgraded Breakfast.
 
 Writes one plain-text line (under 180 characters) upgrading one egg with
-a single addition — the egg cracked into a sizzling spoonful of chili
-crisp so the white fries lacy-crisp around a jammy yolk — to entry.txt.
+a single addition — chili crisp, so the whites fry lacy in spicy
+garlicky red oil around a jammy yolk, in two minutes — to entry.txt.
 Stdlib only, deterministic, exits 0 even if a target path is unwritable.
 """
 
@@ -11,9 +11,9 @@ import os
 import sys
 
 ENTRY = (
-    "Crack one egg into a sizzling spoonful of chili crisp: white fries "
-    "lacy-crisp, yolk stays jammy, spoon every crunchy bit over toast "
-    "soaked in red oil."
+    "One egg, two minutes: crack it into sizzling chili crisp so whites "
+    "fry lacy in spicy garlicky red oil, jammy yolk spills over toast, "
+    "crunchy bits on top."
 )
 
 

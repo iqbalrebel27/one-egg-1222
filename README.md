@@ -1,4 +1,4 @@
-# Egg Cracked Into Sizzling Chili Crisp, Jammy Yolk
+# One Egg, Two Minutes, Sizzling Chili Crisp
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
 [![rank](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/iqbalrebel27/one-egg-1222/rank.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/leaderboard)
@@ -8,11 +8,10 @@ Entry for the make.fun bounty **One Egg, One Seriously Upgraded
 Breakfast**: one plain-text line under 180 characters upgrading one egg
 with one smart addition.
 
-The upgrade: crack one egg straight into a sizzling spoonful of chili
-crisp; the white fries lacy-crisp in the spiced red oil while the yolk
-stays jammy, then every crunchy bit is spooned over toast soaked in
-that oil. One jar does three jobs — frying fat, flavor punch, and
-crunch — in one pan, in about three minutes.
+The upgrade: crack one egg into sizzling chili crisp so the whites fry
+lacy in spicy garlicky red oil, the jammy yolk spills over toast, and
+the crunchy bits land on top. One jar does three jobs — frying fat,
+flavor punch, and crunch — in one pan, in two minutes.
 
 ## Run
 
